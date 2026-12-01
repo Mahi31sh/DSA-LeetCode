@@ -1,6 +1,6 @@
 class Solution {
 public:
-    bool search(vector<int>& nums, int target) {
+    int search(vector<int>& nums, int target) {
         int low=0;
         int n=nums.size();
         int high=n-1;
